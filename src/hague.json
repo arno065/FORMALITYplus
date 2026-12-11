@@ -1,0 +1,522 @@
+{
+  "AD": {
+    "date": "1996-12-31",
+    "objections": false
+  },
+  "AG": {
+    "date": "1981-11-01",
+    "objections": false
+  },
+  "AL": {
+    "date": "2004-05-09",
+    "objections": false
+  },
+  "AM": {
+    "date": "1994-08-14",
+    "objections": false
+  },
+  "AR": {
+    "date": "1988-02-18",
+    "objections": false
+  },
+  "AT": {
+    "date": "1968-01-13",
+    "objections": false
+  },
+  "AU": {
+    "date": "1995-03-16",
+    "objections": false
+  },
+  "AZ": {
+    "date": "2005-03-02",
+    "objections": true
+  },
+  "BA": {
+    "date": "1992-03-06",
+    "objections": false
+  },
+  "BB": {
+    "date": "1966-11-30",
+    "objections": false
+  },
+  "BD": {
+    "date": "2025-03-30",
+    "objections": true
+  },
+  "BE": {
+    "date": "1976-02-09",
+    "objections": false
+  },
+  "BG": {
+    "date": "2001-04-29",
+    "objections": false
+  },
+  "BH": {
+    "date": "2013-12-31",
+    "objections": false
+  },
+  "BI": {
+    "date": "2015-02-13",
+    "objections": true
+  },
+  "BN": {
+    "date": "1987-12-03",
+    "objections": false
+  },
+  "BO": {
+    "date": "2018-05-07",
+    "objections": false
+  },
+  "BR": {
+    "date": "2016-08-14",
+    "objections": false
+  },
+  "BS": {
+    "date": "1973-07-10",
+    "objections": false
+  },
+  "BW": {
+    "date": "1966-09-30",
+    "objections": false
+  },
+  "BY": {
+    "date": "1992-05-31",
+    "objections": false
+  },
+  "BZ": {
+    "date": "1993-04-11",
+    "objections": false
+  },
+  "CA": {
+    "date": "2024-01-11",
+    "objections": false
+  },
+  "CH": {
+    "date": "1973-03-11",
+    "objections": false
+  },
+  "CK": {
+    "date": "2005-04-30",
+    "objections": false
+  },
+  "CL": {
+    "date": "2016-08-30",
+    "objections": false
+  },
+  "CN": {
+    "date": "2023-11-07",
+    "objections": true
+  },
+  "CO": {
+    "date": "2001-01-30",
+    "objections": false
+  },
+  "CR": {
+    "date": "2011-12-14",
+    "objections": false
+  },
+  "CV": {
+    "date": "2010-02-13",
+    "objections": false
+  },
+  "CY": {
+    "date": "1973-04-30",
+    "objections": false
+  },
+  "CZ": {
+    "date": "1999-03-16",
+    "objections": false
+  },
+  "DE": {
+    "date": "1966-02-13",
+    "objections": false
+  },
+  "DK": {
+    "date": "2006-12-29",
+    "objections": false
+  },
+  "DM": {
+    "date": "1978-11-03",
+    "objections": false
+  },
+  "DO": {
+    "date": "2009-08-30",
+    "objections": true
+  },
+  "DZ": {
+    "date": "2026-07-09",
+    "objections": true
+  },
+  "EC": {
+    "date": "2005-04-02",
+    "objections": false
+  },
+  "EE": {
+    "date": "2001-09-30",
+    "objections": false
+  },
+  "ES": {
+    "date": "1978-09-25",
+    "objections": false
+  },
+  "FI": {
+    "date": "1985-08-26",
+    "objections": false
+  },
+  "FJ": {
+    "date": "1970-10-10",
+    "objections": false
+  },
+  "FR": {
+    "date": "1965-01-24",
+    "objections": false
+  },
+  "GB": {
+    "date": "1965-01-24",
+    "objections": false
+  },
+  "GD": {
+    "date": "2002-04-07",
+    "objections": false
+  },
+  "GE": {
+    "date": "2007-05-14",
+    "objections": false
+  },
+  "GR": {
+    "date": "1985-05-18",
+    "objections": false
+  },
+  "GT": {
+    "date": "2017-09-18",
+    "objections": false
+  },
+  "GY": {
+    "date": "2019-04-18",
+    "objections": false
+  },
+  "HN": {
+    "date": "2004-09-30",
+    "objections": false
+  },
+  "HR": {
+    "date": "1991-10-08",
+    "objections": false
+  },
+  "HU": {
+    "date": "1973-01-18",
+    "objections": false
+  },
+  "ID": {
+    "date": "2022-06-04",
+    "objections": false
+  },
+  "IE": {
+    "date": "1999-03-09",
+    "objections": false
+  },
+  "IL": {
+    "date": "1978-08-14",
+    "objections": false
+  },
+  "IN": {
+    "date": "2005-07-14",
+    "objections": true
+  },
+  "IS": {
+    "date": "2004-11-27",
+    "objections": false
+  },
+  "IT": {
+    "date": "1978-02-11",
+    "objections": false
+  },
+  "JM": {
+    "date": "2021-07-03",
+    "objections": false
+  },
+  "JP": {
+    "date": "1970-07-27",
+    "objections": false
+  },
+  "KG": {
+    "date": "2011-07-31",
+    "objections": true
+  },
+  "KN": {
+    "date": "1994-12-14",
+    "objections": false
+  },
+  "KR": {
+    "date": "2007-07-14",
+    "objections": false
+  },
+  "KZ": {
+    "date": "2001-01-30",
+    "objections": false
+  },
+  "LC": {
+    "date": "2002-07-31",
+    "objections": false
+  },
+  "LI": {
+    "date": "1972-09-17",
+    "objections": false
+  },
+  "LR": {
+    "date": "1996-02-08",
+    "objections": true
+  },
+  "LS": {
+    "date": "1966-10-04",
+    "objections": false
+  },
+  "LT": {
+    "date": "1997-07-19",
+    "objections": false
+  },
+  "LU": {
+    "date": "1979-06-03",
+    "objections": false
+  },
+  "LV": {
+    "date": "1996-01-30",
+    "objections": false
+  },
+  "MA": {
+    "date": "2016-08-14",
+    "objections": true
+  },
+  "MC": {
+    "date": "2002-12-31",
+    "objections": false
+  },
+  "MD": {
+    "date": "2007-03-16",
+    "objections": false
+  },
+  "ME": {
+    "date": "2006-06-03",
+    "objections": false
+  },
+  "MH": {
+    "date": "1992-08-14",
+    "objections": false
+  },
+  "MK": {
+    "date": "1991-11-17",
+    "objections": false
+  },
+  "MN": {
+    "date": "2009-12-31",
+    "objections": true
+  },
+  "MT": {
+    "date": "1968-03-03",
+    "objections": false
+  },
+  "MU": {
+    "date": "1968-03-12",
+    "objections": false
+  },
+  "MW": {
+    "date": "1967-12-02",
+    "objections": false
+  },
+  "MX": {
+    "date": "1995-08-14",
+    "objections": false
+  },
+  "NA": {
+    "date": "2001-01-30",
+    "objections": false
+  },
+  "NI": {
+    "date": "2013-05-14",
+    "objections": false
+  },
+  "NL": {
+    "date": "1965-10-08",
+    "objections": false
+  },
+  "NO": {
+    "date": "1983-07-29",
+    "objections": false
+  },
+  "NU": {
+    "date": "1999-03-02",
+    "objections": false
+  },
+  "NZ": {
+    "date": "2001-11-22",
+    "objections": false
+  },
+  "OM": {
+    "date": "2012-01-30",
+    "objections": false
+  },
+  "PA": {
+    "date": "1991-08-04",
+    "objections": false
+  },
+  "PE": {
+    "date": "2010-09-30",
+    "objections": true
+  },
+  "PH": {
+    "date": "2019-05-14",
+    "objections": true
+  },
+  "PK": {
+    "date": "2023-03-09",
+    "objections": true
+  },
+  "PL": {
+    "date": "2005-08-14",
+    "objections": false
+  },
+  "PT": {
+    "date": "1969-02-04",
+    "objections": false
+  },
+  "PW": {
+    "date": "2020-06-23",
+    "objections": false
+  },
+  "PY": {
+    "date": "2014-08-30",
+    "objections": false
+  },
+  "RO": {
+    "date": "2001-03-16",
+    "objections": false
+  },
+  "RS": {
+    "date": "1992-04-27",
+    "objections": false
+  },
+  "RU": {
+    "date": "1992-05-31",
+    "objections": false
+  },
+  "RW": {
+    "date": "2024-06-05",
+    "objections": true
+  },
+  "SA": {
+    "date": "2022-12-07",
+    "objections": false
+  },
+  "SC": {
+    "date": "1979-03-31",
+    "objections": false
+  },
+  "SE": {
+    "date": "1999-05-01",
+    "objections": false
+  },
+  "SG": {
+    "date": "2021-09-16",
+    "objections": false
+  },
+  "SI": {
+    "date": "1991-06-25",
+    "objections": false
+  },
+  "SK": {
+    "date": "2002-02-18",
+    "objections": false
+  },
+  "SM": {
+    "date": "1995-02-13",
+    "objections": false
+  },
+  "SN": {
+    "date": "2023-03-23",
+    "objections": true
+  },
+  "SR": {
+    "date": "1975-11-25",
+    "objections": false
+  },
+  "ST": {
+    "date": "2008-09-13",
+    "objections": false
+  },
+  "SV": {
+    "date": "1996-05-31",
+    "objections": false
+  },
+  "SZ": {
+    "date": "1968-09-06",
+    "objections": false
+  },
+  "TH": {
+    "date": "2027-02-28",
+    "objections": false
+  },
+  "TJ": {
+    "date": "2015-10-31",
+    "objections": true
+  },
+  "TN": {
+    "date": "2018-03-30",
+    "objections": true
+  },
+  "TO": {
+    "date": "1970-06-04",
+    "objections": false
+  },
+  "TR": {
+    "date": "1985-09-29",
+    "objections": false
+  },
+  "TT": {
+    "date": "2000-07-14",
+    "objections": false
+  },
+  "UA": {
+    "date": "2003-12-22",
+    "objections": false
+  },
+  "US": {
+    "date": "1981-10-15",
+    "objections": false
+  },
+  "UY": {
+    "date": "2012-10-14",
+    "objections": false
+  },
+  "UZ": {
+    "date": "2012-04-15",
+    "objections": true
+  },
+  "VC": {
+    "date": "1979-10-27",
+    "objections": false
+  },
+  "VE": {
+    "date": "1999-03-16",
+    "objections": false
+  },
+  "VN": {
+    "date": "2026-09-11",
+    "objections": true
+  },
+  "VU": {
+    "date": "1980-07-30",
+    "objections": false
+  },
+  "WS": {
+    "date": "1999-09-13",
+    "objections": false
+  },
+  "XK": {
+    "date": "2016-07-14",
+    "objections": true
+  },
+  "ZA": {
+    "date": "1995-04-30",
+    "objections": false
+  }
+}

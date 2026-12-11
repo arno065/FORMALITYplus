@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "FORMALITY+",
+    "slug": "formality-plus",
+    "scheme": "formality-plus",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite"
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "android": {
+      "package": "app.formality.plus",
+      "versionCode": 1
+    },
+    "version": "0.1.0"
+  }
+}
