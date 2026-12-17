@@ -1,5 +1,5 @@
 import { useState, type PropsWithChildren, type ReactNode } from 'react';
-import { Linking, Modal, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions, type TextProps } from 'react-native';
+import { Image, Linking, Modal, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions, type TextProps } from 'react-native';
 import Feather from '@expo/vector-icons/Feather';
 import { usePathname, useRouter, type Href } from 'expo-router';
 import { countries, country, flag, type Auth, type Source } from './rules';
@@ -88,7 +88,7 @@ function Nav({ horizontal = false }: { horizontal?: boolean }) {
   return horizontal ? <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 6, paddingHorizontal: 15, paddingBottom: 8 }}>{nav}</ScrollView> : <View style={{ gap: 5 }}>{nav}</View>;
 }
 function Brand() {
-  return <Row><View style={styles.logo}><Icon name="globe" tint="#06181b" size={22} /></View><View><T style={{ fontSize: 20, fontWeight: '900', letterSpacing: 0.2 }}>FORMALITY<T style={{ color: color.cyan, fontSize: 20 }}>+</T></T><T style={{ color: color.muted, fontSize: 10, letterSpacing: 1.2 }}>MARIAGE INTERNATIONAL</T></View></Row>;
+  return <Row><Image source={require('../assets/logo.png')} accessibilityLabel="Logo FORMALITY+" style={styles.logo} resizeMode="contain" /><View><T style={{ fontSize: 20, fontWeight: '900', letterSpacing: 0.2 }}>FORMALITY<T style={{ color: '#d9b66d', fontSize: 20 }}>+</T></T><T style={{ color: color.muted, fontSize: 10, letterSpacing: 1.2 }}>MARIAGE INTERNATIONAL</T></View></Row>;
 }
 export function Shell({ children }: { children: ReactNode }) {
   const { width } = useWindowDimensions();
@@ -132,7 +132,7 @@ export const styles = StyleSheet.create({
   option: { minHeight: 41, flexDirection: 'row', gap: 8, alignItems: 'center', paddingHorizontal: 10, borderBottomWidth: 1, borderColor: color.border },
   check: { width: 21, height: 21, borderRadius: 5, borderColor: '#60758a', borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
   choice: { backgroundColor: color.input, paddingHorizontal: 10, paddingVertical: 8, borderWidth: 1, borderColor: color.border, borderRadius: 8 },
-  logo: { width: 38, height: 38, borderRadius: 10, justifyContent: 'center', alignItems: 'center', backgroundColor: color.cyan },
+  logo: { width: 42, height: 42, borderRadius: 10 },
   sidebar: { width: 224, backgroundColor: color.side, borderRightWidth: 1, borderColor: color.border, padding: 18, paddingTop: 24 },
   overline: { fontSize: 10, fontWeight: '800', letterSpacing: 1.2, color: color.muted, paddingLeft: 9 },
   navItem: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 10, minHeight: 41, borderRadius: 8, borderWidth: 1, borderColor: 'transparent' },
