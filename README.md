@@ -29,9 +29,9 @@ Le dossier et sa checklist sont enregistrés avec SQLite sur Android et iOS, et 
 
 Les sources s’affichent dans l’application. La base juridique est embarquée dans la version installée et évolue avec une nouvelle version de l’application.
 
-## APK Android 0.1.0
+## APK Android
 
-L’APK de la première version est disponible dans les préversions GitHub du dépôt. Il embarque les écrans et le référentiel et nécessite Android 7.0 ou supérieur. La compilation, la signature et l’intégrité du fichier ont été vérifiées. Les essais sur un téléphone réel restent à effectuer.
+La préversion 0.1.1 avec le nouveau logo est disponible dans les [préversions GitHub du dépôt](https://github.com/arno065/FORMALITYplus/releases/tag/v0.1.1). Il embarque les écrans et le référentiel et nécessite Android 7.0 ou supérieur. La compilation, la signature et l’intégrité du fichier ont été vérifiées. Les essais sur un téléphone réel restent à effectuer.
 
 Le projet Android généré est inclus dans `android/`. Il utilise Java 21, les SDK Android 35 et 36, les Build Tools 35.0.0 et 36.0.0, le NDK 27.1.12297006 et CMake 3.22.1. Installez les dépendances JavaScript avec `npm ci`, configurez `ANDROID_HOME` vers votre SDK et configurez la signature avant de compiler.
 

@@ -15,13 +15,13 @@
     },
     "android": {
       "package": "app.formality.plus",
-      "versionCode": 1,
+      "versionCode": 2,
       "adaptiveIcon": {
         "foregroundImage": "./assets/logo.png",
         "backgroundColor": "#102b50"
       }
     },
-    "version": "0.1.0",
+    "version": "0.1.1",
     "icon": "./assets/logo.png",
     "splash": {
       "image": "./assets/logo.png",
